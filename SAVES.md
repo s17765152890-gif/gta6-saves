@@ -1,6 +1,6 @@
 ﻿# GTA 6 saves
 
-Last sync: 2026-12-11 03:13:28  (local time)
+Last sync: 2026-12-11 03:43:28  (local time)
 
 | Slot | Saved at | Size |
 | --- | --- | --- |
@@ -16,6 +16,6 @@ Last sync: 2026-12-11 03:13:28  (local time)
 | SARC0009~f3a9bde1a0577be1 | 2026-12-10 17:26:38 | 313 KB |
 | SARC0010~f3ad3ae1a05a861f | 2026-12-10 20:30:07 | 322 KB |
 | SARC0011~f3ad39e1a05a846c | 2026-12-11 02:58:55 | 323 KB |
-| SARC0015~f3ad35e1a05a7da0 | 2026-12-11 03:13:28 | 323 KB |
+| SARC0015~f3ad35e1a05a7da0 | 2026-12-11 02:44:53 | 323 KB |
 
 Source folder: `C:\Users\wn_da\AppData\Local\CNF-Larp-Community\data\7952987A\saves`
